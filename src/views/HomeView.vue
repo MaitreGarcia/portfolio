@@ -28,7 +28,7 @@ const downloadCV = () => {
       </div>
     </div>
   </header>
-  <div class="bg-blue-600 w-full sticky top-0 text-white">
+  <div class="bg-blue-600 w-full sticky top-0 text-white z-10">
     <ToolBar @download-cv="downloadCV" />
   </div>
   <main class="flex flex-col gap-5 p-4 max-w-screen-lg mx-auto">
