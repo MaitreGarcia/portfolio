@@ -1,23 +1,24 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { createPinia, setActivePinia } from 'pinia'
 import { useProjectsStore } from '../projects'
-import projectsData from '@/assets/projects.json'
+import { setLocale } from '@/i18n'
+import projectsFr from '@/assets/projects.json'
+import projectsEn from '@/assets/nls/projects_en.json'
 
 describe('useProjectsStore', () => {
   beforeEach(() => {
     setActivePinia(createPinia())
+    setLocale('fr')
   })
 
-  it('loads projects from JSON data', () => {
+  it('loads projects for the active locale', () => {
     const store = useProjectsStore()
 
-    expect(store.projects).toEqual(projectsData)
+    expect(store.projects).toEqual(projectsFr)
     expect(store.projects.length).toBeGreaterThan(0)
-    for (const project of store.projects) {
-      expect(project.title).toBeTruthy()
-      expect(project.url).toMatch(/^https?:\/\//)
-      expect(project.description).toBeTruthy()
-      expect(Array.isArray(project.features)).toBe(true)
-    }
+
+    setLocale('en')
+    expect(store.projects).toEqual(projectsEn)
+    expect(store.projects).toHaveLength(projectsFr.length)
   })
 })

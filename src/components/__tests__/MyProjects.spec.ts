@@ -5,10 +5,12 @@ import MyProjects from '../MyProjects.vue'
 import SubTitle from '../SubTitle.vue'
 import SubHeader from '../SubHeader.vue'
 import { useProjectsStore } from '@/stores/projects'
+import { i18n, setLocale } from '@/i18n'
 
 describe('MyProjects', () => {
   beforeEach(() => {
     setActivePinia(createPinia())
+    setLocale('fr')
   })
 
   it('renders project cards with image, title, description, and features', () => {
@@ -33,11 +35,12 @@ describe('MyProjects', () => {
 
     const wrapper = mount(MyProjects, {
       global: {
+        plugins: [i18n],
         components: { SubTitle, SubHeader },
       },
     })
 
-    expect(wrapper.text()).toContain('Projects')
+    expect(wrapper.text()).toContain('Projets')
 
     const cards = wrapper.findAll('a')
     expect(cards).toHaveLength(2)

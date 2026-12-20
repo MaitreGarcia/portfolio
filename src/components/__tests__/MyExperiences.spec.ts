@@ -5,10 +5,12 @@ import MyExperiences from '../MyExperiences.vue'
 import SubTitle from '../SubTitle.vue'
 import SubHeader from '../SubHeader.vue'
 import { useExperiencesStore } from '@/stores/experiences'
+import { i18n, setLocale } from '@/i18n'
 
 describe('MyExperiences', () => {
   beforeEach(() => {
     setActivePinia(createPinia())
+    setLocale('fr')
   })
 
   it('renders experiences with dates, companies, descriptions, tasks, and project links', () => {
@@ -32,11 +34,12 @@ describe('MyExperiences', () => {
 
     const wrapper = mount(MyExperiences, {
       global: {
+        plugins: [i18n],
         components: { SubTitle, SubHeader },
       },
     })
 
-    expect(wrapper.text()).toContain('Experiences')
+    expect(wrapper.text()).toContain('Expériences')
     expect(wrapper.text()).toContain('Acme Corp :')
     expect(wrapper.text()).toContain('Lead Developer')
     expect(wrapper.text()).toContain('Leading web architecture')
