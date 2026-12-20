@@ -4,17 +4,24 @@ defineOptions({
 })
 
 const { href, reverse = false } = defineProps<{
-  href?: string,
+  href?: string
   reverse?: boolean
 }>()
 </script>
 <template>
-  <a :href="href ?? ''"
-    :target="href ? '_blank' : ''"
-    class="cursor-pointer flex flex-col items-center border border-default rounded-xl shadow-md w-full relative"
-    :class="[{
-      'md:flex-row-reverse': reverse
-    }]">
+  <component
+    :is="href ? 'a' : 'div'"
+    :href="href || undefined"
+    :target="href ? '_blank' : undefined"
+    :rel="href ? 'noopener noreferrer' : undefined"
+    class="group flex flex-col bg-white border border-slate-200/80 rounded-2xl shadow-sm overflow-hidden w-full relative transition-all duration-300"
+    :class="[
+      {
+        'md:flex-row-reverse': reverse,
+        'cursor-pointer hover:shadow-xl hover:-translate-y-1 hover:border-slate-300': Boolean(href),
+        'hover:shadow-md hover:border-slate-300/90': !href,
+      },
+    ]">
     <slot />
-  </a>
+  </component>
 </template>
