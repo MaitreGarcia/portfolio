@@ -15,10 +15,23 @@ describe('ToolBar', () => {
       },
     })
 
-    const link = wrapper.find('a[aria-label="Visiter GitHub"]')
-    expect(link.exists()).toBe(true)
-    expect(link.attributes('href')).toBe('https://github.com/MaitreGarcia')
+    const githubLink = wrapper.find('a[aria-label="Visiter GitHub"]')
+    expect(githubLink.exists()).toBe(true)
+    expect(githubLink.attributes('href')).toBe('https://github.com/MaitreGarcia')
+
+    const linkedinLink = wrapper.find('a[aria-label="Visiter LinkedIn"]')
+    expect(linkedinLink.exists()).toBe(true)
+    expect(linkedinLink.attributes('href')).toBe('https://www.linkedin.com/in/l%C3%A9o-garcia-canelo')
     expect(wrapper.find('button[aria-label="Passer en anglais"]').exists()).toBe(true)
+
+    const navLinks = wrapper.findAll('nav a')
+    expect(navLinks.map((el) => el.attributes('href'))).toEqual([
+      '#about',
+      '#experiences',
+      '#projects',
+      '#skills',
+      '#education',
+    ])
   })
 
   it('emits download-cv when the download button is clicked', async () => {

@@ -9,4 +9,5 @@ export type Experiences = {
   isPersonalProject?: boolean,
   href?: string,
   project?: string,
+  tags?: string[],
 }

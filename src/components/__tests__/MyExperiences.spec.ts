@@ -22,6 +22,7 @@ describe('MyExperiences', () => {
         project: 'acme-store',
         year_started: 2024,
         description: 'Leading web architecture',
+        tags: ['Vue 3', 'TypeScript'],
         tasks: ['Build Vue 3 app', 'Set up CI'],
       },
       {
@@ -40,12 +41,14 @@ describe('MyExperiences', () => {
     })
 
     expect(wrapper.text()).toContain('Expériences')
+    expect(wrapper.text()).toContain('2024 – Présent')
     expect(wrapper.text()).toContain('Acme Corp :')
     expect(wrapper.text()).toContain('Lead Developer')
     expect(wrapper.text()).toContain('Leading web architecture')
+    expect(wrapper.text()).toContain('Vue 3')
+    expect(wrapper.text()).toContain('TypeScript')
     expect(wrapper.text()).toContain('Build Vue 3 app')
-    expect(wrapper.text()).toContain('2020')
-    expect(wrapper.text()).toContain('2023')
+    expect(wrapper.text()).toContain('2020 – 2023')
     expect(wrapper.text()).toContain('Freelance Developer')
 
     const projectLink = wrapper.find('a[href="#acme-store"]')

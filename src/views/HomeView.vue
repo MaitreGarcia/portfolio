@@ -1,13 +1,13 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
-import MyExperiences from '@/components/MyExperiences.vue';
-import MySkills from '@/components/MySkills.vue';
-import MyEducation from '@/components/MyEducation.vue';
-import AboutMe from '@/components/AboutMe.vue';
-import ToolBar from '@/components/ToolBar.vue';
+import MyExperiences from '@/components/MyExperiences.vue'
+import MySkills from '@/components/MySkills.vue'
+import MyEducation from '@/components/MyEducation.vue'
+import AboutMe from '@/components/AboutMe.vue'
+import ToolBar from '@/components/ToolBar.vue'
+import MyProjects from '@/components/MyProjects.vue'
 
-import { ComputerDesktopIcon } from '@heroicons/vue/24/solid'
-import MyProjects from '@/components/MyProjects.vue';
+import { ArrowDownTrayIcon, ComputerDesktopIcon, EnvelopeIcon } from '@heroicons/vue/24/solid'
 
 const { locale, t } = useI18n()
 
@@ -20,6 +20,8 @@ const downloadCV = () => {
   const cvUrl = cvFiles[locale.value] ?? cvFiles.fr
   window.open(cvUrl, '_blank')
 }
+
+const currentYear = new Date().getFullYear()
 </script>
 <template>
   <header class="flex flex-col bg-brand p-6 w-full justify-center items-center h-[300px] gap-3">
@@ -39,11 +41,63 @@ const downloadCV = () => {
   <div class="bg-brand w-full sticky top-0 text-white z-10 shadow-sm">
     <ToolBar @download-cv="downloadCV" />
   </div>
-  <main class="flex flex-col gap-8 px-4 py-8 max-w-screen-lg mx-auto">
-    <AboutMe />
-    <MyExperiences />
-    <MyProjects />
-    <MySkills />
-    <MyEducation />
+  <main class="flex flex-col gap-10 px-4 py-8 max-w-screen-lg mx-auto">
+    <section id="about" class="scroll-mt-20">
+      <AboutMe />
+    </section>
+    <section id="experiences" class="scroll-mt-20">
+      <MyExperiences />
+    </section>
+    <section id="projects" class="scroll-mt-20">
+      <MyProjects />
+    </section>
+    <section id="skills" class="scroll-mt-20">
+      <MySkills />
+    </section>
+    <section id="education" class="scroll-mt-20">
+      <MyEducation />
+    </section>
   </main>
+  <footer class="mt-12 bg-brand text-white">
+    <div class="max-w-screen-lg mx-auto px-4 py-8 flex flex-col gap-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="text-center md:text-left">
+          <div class="text-lg font-bold tracking-tight">Léo Garcia Canelo</div>
+          <div class="text-sm text-sky-100/80">{{ t('header.role') }}</div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <a
+            href="mailto:garciacanelo.leo14@gmail.com"
+            class="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm text-white hover:bg-white/10 transition-colors">
+            <EnvelopeIcon class="w-4 h-4 text-amber-400" />
+            <span>garciacanelo.leo14@gmail.com</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/l%C3%A9o-garcia-canelo"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm text-white hover:bg-white/10 transition-colors">
+            <span>LinkedIn</span>
+          </a>
+          <a
+            href="https://github.com/MaitreGarcia"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm text-white hover:bg-white/10 transition-colors">
+            <span>GitHub</span>
+          </a>
+          <button
+            type="button"
+            class="cursor-pointer inline-flex items-center gap-2 rounded-full bg-amber-500 hover:bg-amber-400 text-brand-dark font-semibold px-4 py-2 text-sm shadow-sm transition-colors"
+            @click="downloadCV">
+            <ArrowDownTrayIcon class="w-4 h-4" />
+            <span>{{ t('footer.downloadCv') }}</span>
+          </button>
+        </div>
+      </div>
+      <div class="border-t border-white/15 pt-4 text-center text-xs text-sky-100/70">
+        © {{ currentYear }} Léo Garcia Canelo. {{ t('footer.rights') }}
+      </div>
+    </div>
+  </footer>
 </template>

@@ -6,14 +6,16 @@
     "year_started": 2024,
     "description": "Lead Developer for Dassault Systèmes' OnlineStore service, specializing in scalable web applications. Responsible for technical vision and team mentoring, I oversee the full lifecycle of critical services with a constant focus on code quality, performance, and customer experience.",
     "href": "https://my.3dexperience.3ds.com/offers/Makers_Sculptor",
+    "tags": ["Vue 3", "TypeScript", "SSR", "FSD", "Node.js", "Vitest", "Cypress", "SonarQube", "Unlighthouse", "Kubernetes", "Docker", "GitLab CI"],
     "tasks": [
-      "Implemented a server-side rendering (SSR) architecture using Vue 3 and TypeScript,",
-      "Established a Feature-Sliced Design (FSD) front-end project architecture,",
-      "Designed and deployed a microservices-based Node.js architecture,",
-      "Defined and implemented a unit and end-to-end testing strategy (Vitest and Cypress),",
-      "Managed DevOps infrastructure and a continuous integration (CI) pipeline with GitLab CI,",
-      "Handled budget management and service cost optimization,",
-      "Deployed infrastructure plans using Kubernetes and Docker."
+      "Architected and implemented a server-side rendered (SSR) front-end using Vue 3, TypeScript, and Feature-Sliced Design (FSD),",
+      "Designed and deployed a microservices-based Node.js back-end architecture,",
+      "Defined a comprehensive quality strategy: unit and E2E testing (Vitest, Cypress), code coverage tracking, and SonarQube integration,",
+      "Automated quality and performance checks in CI: custom FSD architecture validation script and Unlighthouse scans with quality gates,",
+      "Built a fully mocked CI pipeline with Cypress to test the entire website end-to-end before handoff to the QA team,",
+      "Managed DevOps infrastructure, GitLab CI/CD pipelines, and container deployments with Docker and Kubernetes,",
+      "Knowledge sharing, mentoring, and upskilling of the team and cross-functional teammates,",
+      "Handled budget management and service cost optimization."
     ]
   },
   {
@@ -24,6 +26,7 @@
     "year_ended": 2024,
     "description": "Engineering Manager leading a team of 5 developers for the Make Marketplace application",
     "href": "https://make.3dexperience.3ds.com/",
+    "tags": ["Vue 3", "SSR", "SEO", "Management"],
     "tasks": [
       "Migrated the application from Vue 2 to Vue 3,",
       "Implemented a server-side rendering (SSR) architecture,",
@@ -33,7 +36,7 @@
       "Managed the team and built a shared strategic roadmap,",
       "Handled recruitment and crisis management,",
       "Built a salary increase plan,",
-      "Defined a training and skills development plan for team members."
+      "Knowledge sharing across the team and with partner teams, and defining a training and skills development plan for team members."
     ]
   },
   {
@@ -44,6 +47,7 @@
     "year_ended": 2023,
     "description": "Developer on Dassault Systèmes' Make application",
     "href": "https://make.3dexperience.3ds.com/",
+    "tags": ["Vue.js", "JavaScript", "RequireJS", "SEO", "Three.js"],
     "tasks": [
       "Migrated an existing application to Vue.js,",
       "Refactored existing web pages,",
@@ -51,7 +55,7 @@
       "Defined and developed new features,",
       "Built user interfaces,",
       "Resolved technical issues and bugs,",
-      "Mentored an apprentice."
+      "Knowledge sharing with teammates and mentoring an apprentice."
     ]
   },
   {
@@ -60,6 +64,7 @@
     "year_started": 2014,
     "year_ended": 2019,
     "href": "https://www.inmac-wstore.com/",
+    "tags": ["Vue.js", ".NET Core", "SQL Server", "SharePoint", "IIS", "TFS"],
     "tasks": [
       "Developed web applications using Vue.js and .NET Core,",
       "Installed and configured SQL Server databases,",
@@ -74,6 +79,7 @@
     "description": "Co-creator and developer of Monkey-Tracking, a freelance initiative for automated cryptocurrency portfolio management.",
     "year_started": 2018,
     "year_ended": 2019,
+    "tags": ["Nuxt", "MongoDB", "Docker", "PWA", "GitLab CI"],
     "tasks": [
       "Developed a Nuxt application,",
       "Implemented a MongoDB database,",

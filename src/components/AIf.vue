@@ -5,7 +5,7 @@ const { href } = defineProps<{
 </script>
 <template>
   <template v-if="href">
-    <a :href="href">
+    <a :href="href" class="inline-flex items-center hover:underline decoration-brand/40 underline-offset-4">
       <slot />
     </a>
   </template>

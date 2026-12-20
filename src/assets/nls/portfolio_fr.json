@@ -4,15 +4,24 @@
   },
   "toolbar": {
     "visitGithub": "Visiter GitHub",
+    "visitLinkedin": "Visiter LinkedIn",
     "downloadCv": "Télécharger le CV",
     "switchLanguage": "Passer en anglais"
   },
+  "nav": {
+    "about": "À propos",
+    "experiences": "Expériences",
+    "projects": "Projets",
+    "skills": "Compétences",
+    "education": "Formation"
+  },
   "about": {
     "title": "À propos de moi",
-    "description": "Construire des projets techniques de pointe est une passion qui m'habite au quotidien. J'aime également accompagner mes équipes dans leur croissance. Face aux défis de demain, je cherche à allier mon amour du code à une approche plus verte et efficace de la technologie."
+    "description": "Construire des projets techniques de pointe est une passion qui m'habite au quotidien. J'aime également accompagner mes équipes dans leur croissance. Passionné par l'automatisation — aussi bien dans mes pipelines GitLab CI que dans des jeux comme Satisfactory et Factorio — je cherche face aux défis de demain à allier mon amour du code à une approche plus verte et efficace de la technologie."
   },
   "experiences": {
-    "title": "Expériences"
+    "title": "Expériences",
+    "present": "Présent"
   },
   "projects": {
     "title": "Projets"
@@ -27,10 +36,9 @@
   "education": {
     "title": "Formation"
   },
-  "discoverProject": {
-    "label": "Découvrir le projet"
-  },
-  "workInProgress": {
-    "label": "En cours de développement"
+  "footer": {
+    "contact": "Me contacter",
+    "downloadCv": "Télécharger mon CV",
+    "rights": "Tous droits réservés."
   }
 }

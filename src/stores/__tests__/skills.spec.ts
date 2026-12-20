@@ -46,6 +46,8 @@ describe('useSkillsStore', () => {
       'Cypress',
       'Vitest',
       'Page Objects',
+      'SonarQube',
+      'Unlighthouse',
     ])
   })
 

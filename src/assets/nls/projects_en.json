@@ -5,6 +5,7 @@
     "image": "https://ik.imagekit.io/7gl7a1msg/onlinestore.webp",
     "url": "https://my.3dexperience.3ds.com/offers/Makers_Sculptor",
     "description": "Dassault Systèmes' online store for purchasing 3DS solutions such as SOLIDWORKS and CATIA",
+    "tags": ["Vue 3", "TypeScript", "SSR", "FSD", "Node.js"],
     "features": [
       "Product management",
       "Shopping cart management",
@@ -19,11 +20,27 @@
     "image": "https://ik.imagekit.io/7gl7a1msg/make.webp",
     "url": "https://make.3dexperience.3ds.com/",
     "description": "Online marketplace connecting customers with on-demand printing and manufacturing services",
+    "tags": ["Vue 3", "Three.js", "SSR", "SOLIDWORKS"],
     "features": [
       "Shopping cart management",
       "Manufacturing request specification configurator (3D printing, CNC machining, laser cutting, etc.)",
       "3D product visualization powered by Three.js",
       "SOLIDWORKS add-in compatibility mode"
+    ]
+  },
+  {
+    "title": "Personal Portfolio",
+    "id": "portfolio",
+    "url": "https://github.com/MaitreGarcia/portfolio",
+    "description": "My bilingual (FR/EN) interactive portfolio and resume website, built with a strong focus on code quality, performance, and modern engineering practices.",
+    "tags": ["Vue 3", "TypeScript", "Vite", "Tailwind CSS", "Pinia", "vue-i18n", "Vitest", "GitHub Actions", "AI / Antigravity"],
+    "features": [
+      "Built with Vue 3, TypeScript, Pinia, and Tailwind CSS v4",
+      "Full French / English localization powered by vue-i18n with downloadable PDF resumes",
+      "Unit test suite (Vitest & Vue Test Utils) and E2E testing (Cypress)",
+      "Automated CI pipeline with GitHub Actions (lint, type-check, tests, and build)",
+      "Bundled with Vite and monitored with Vercel Analytics",
+      "Built and refined with AI assistance (Antigravity)"
     ]
   }
 ]
