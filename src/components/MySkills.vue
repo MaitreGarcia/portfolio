@@ -1,9 +1,11 @@
 <script setup lang="ts">
+import { useI18n } from 'vue-i18n'
 import { BriefcaseIcon } from '@heroicons/vue/24/solid'
 import { useSkillsStore } from '@/stores/skills';
 import Card from './Card.vue';
 import CommonContainer from './CommonContainer.vue';
 
+const { t } = useI18n()
 const skillsStore = useSkillsStore();
 </script>
 <template>
@@ -12,7 +14,7 @@ const skillsStore = useSkillsStore();
       <template #icon>
         <BriefcaseIcon class="h-6 w-6" />
       </template>
-      Compétences
+      {{ t('skills.title') }}
     </SubTitle>
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
       <Card href="#"
@@ -34,10 +36,10 @@ const skillsStore = useSkillsStore();
                 </template>
                 <template v-else>
                   <template v-if="skill.level === 1">
-                    Débutant
+                    {{ t('skills.levels.beginner') }}
                   </template>
                   <template v-if="skill.level === 2">
-                    Confirmé
+                    {{ t('skills.levels.confirmed') }}
                   </template>
                 </template>
               </div>

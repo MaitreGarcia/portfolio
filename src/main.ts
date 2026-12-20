@@ -4,6 +4,7 @@ import { inject } from '@vercel/analytics';
 
 import App from './App.vue'
 import router from './router'
+import { i18n } from './i18n'
 
 import './assets/main.css'
 
@@ -18,6 +19,11 @@ app.component('SubHeader', SubHeader)
 
 app.use(createPinia())
 app.use(router)
+app.use(i18n)
+
+if (typeof document !== 'undefined') {
+  document.documentElement.lang = i18n.global.locale.value
+}
 
 // ImageKitId: 7gl7a1msg
 

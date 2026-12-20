@@ -1,25 +1,21 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { createPinia, setActivePinia } from 'pinia'
 import { useSkillsStore } from '../skills'
-import skillsData from '@/assets/skills.json'
+import { setLocale } from '@/i18n'
+import skillsFr from '@/assets/skills.json'
+import skillsEn from '@/assets/nls/skills_en.json'
 
 describe('useSkillsStore', () => {
   beforeEach(() => {
     setActivePinia(createPinia())
+    setLocale('fr')
   })
 
-  it('loads skills from JSON data', () => {
+  it('loads French skills by default and switches to English when locale changes', () => {
     const store = useSkillsStore()
 
-    expect(store.skills).toEqual(skillsData)
-    expect(store.skills.length).toBeGreaterThan(0)
-  })
-
-  it('groups skills by category in skillsByCategory', () => {
-    const store = useSkillsStore()
-    const grouped = store.skillsByCategory
-
-    expect(Object.keys(grouped)).toEqual([
+    expect(store.skills).toEqual(skillsFr)
+    expect(Object.keys(store.skillsByCategory)).toEqual([
       'JavaScript',
       'Web',
       'Microsoft',
@@ -27,6 +23,22 @@ describe('useSkillsStore', () => {
       'Testing',
       'Langues',
     ])
+
+    setLocale('en')
+    expect(store.skills).toEqual(skillsEn)
+    expect(Object.keys(store.skillsByCategory)).toEqual([
+      'JavaScript',
+      'Web',
+      'Microsoft',
+      'Tools',
+      'Testing',
+      'Languages',
+    ])
+  })
+
+  it('groups all skills by category in skillsByCategory', () => {
+    const store = useSkillsStore()
+    const grouped = store.skillsByCategory
 
     const totalGrouped = Object.values(grouped).reduce((sum, list) => sum + list.length, 0)
     expect(totalGrouped).toBe(store.skills.length)

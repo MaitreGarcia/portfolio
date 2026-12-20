@@ -1,4 +1,5 @@
 <script lang="ts" setup>
+import { useI18n } from 'vue-i18n'
 import { useProjectsStore } from '@/stores/projects';
 import { PresentationChartBarIcon } from '@heroicons/vue/24/solid';
 import Card from './Card.vue';
@@ -6,6 +7,7 @@ import SubHeader from './SubHeader.vue';
 import CommonContainer from './CommonContainer.vue';
 import ContentList from './ContentList.vue';
 
+const { t } = useI18n()
 const projectsStore = useProjectsStore()
 </script>
 <template>
@@ -14,7 +16,7 @@ const projectsStore = useProjectsStore()
       <template #icon>
         <PresentationChartBarIcon class="h-6 w-6" />
       </template>
-      Projects
+      {{ t('projects.title') }}
     </SubTitle>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
       <Card v-for="project in projectsStore.projects"

@@ -1,0 +1,36 @@
+{
+  "header": {
+    "role": "Lead Developer"
+  },
+  "toolbar": {
+    "visitGithub": "Visiter GitHub",
+    "downloadCv": "Télécharger le CV",
+    "switchLanguage": "Passer en anglais"
+  },
+  "about": {
+    "title": "À propos de moi",
+    "description": "Construire des projets techniques de pointe est une passion qui m'habite au quotidien. J'aime également accompagner mes équipes dans leur croissance. Face aux défis de demain, je cherche à allier mon amour du code à une approche plus verte et efficace de la technologie."
+  },
+  "experiences": {
+    "title": "Expériences"
+  },
+  "projects": {
+    "title": "Projets"
+  },
+  "skills": {
+    "title": "Compétences",
+    "levels": {
+      "beginner": "Débutant",
+      "confirmed": "Confirmé"
+    }
+  },
+  "education": {
+    "title": "Formation"
+  },
+  "discoverProject": {
+    "label": "Découvrir le projet"
+  },
+  "workInProgress": {
+    "label": "En cours de développement"
+  }
+}

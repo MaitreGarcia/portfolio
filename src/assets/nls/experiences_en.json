@@ -1,0 +1,85 @@
+[
+  {
+    "title": "Lead Developer - OnlineStore",
+    "project": "3dsonlinestore",
+    "company": "Dassault Systèmes",
+    "year_started": 2024,
+    "description": "Lead Developer for Dassault Systèmes' OnlineStore service, specializing in scalable web applications. Responsible for technical vision and team mentoring, I oversee the full lifecycle of critical services with a constant focus on code quality, performance, and customer experience.",
+    "href": "https://my.3dexperience.3ds.com/offers/Makers_Sculptor",
+    "tasks": [
+      "Implemented a server-side rendering (SSR) architecture using Vue 3 and TypeScript,",
+      "Established a Feature-Sliced Design (FSD) front-end project architecture,",
+      "Designed and deployed a microservices-based Node.js architecture,",
+      "Defined and implemented a unit and end-to-end testing strategy (Vitest and Cypress),",
+      "Managed DevOps infrastructure and a continuous integration (CI) pipeline with GitLab CI,",
+      "Handled budget management and service cost optimization,",
+      "Deployed infrastructure plans using Kubernetes and Docker."
+    ]
+  },
+  {
+    "title": "Engineering Manager - Software Development",
+    "project": "3dsmake",
+    "company": "Dassault Systèmes",
+    "year_started": 2023,
+    "year_ended": 2024,
+    "description": "Engineering Manager leading a team of 5 developers for the Make Marketplace application",
+    "href": "https://make.3dexperience.3ds.com/",
+    "tasks": [
+      "Migrated the application from Vue 2 to Vue 3,",
+      "Implemented a server-side rendering (SSR) architecture,",
+      "Search engine optimization (SEO),",
+      "Defined and developed new features,",
+      "Assigned features across team members,",
+      "Managed the team and built a shared strategic roadmap,",
+      "Handled recruitment and crisis management,",
+      "Built a salary increase plan,",
+      "Defined a training and skills development plan for team members."
+    ]
+  },
+  {
+    "title": "Software Development Engineer",
+    "project": "3dsmake",
+    "company": "Dassault Systèmes",
+    "year_started": 2019,
+    "year_ended": 2023,
+    "description": "Developer on Dassault Systèmes' Make application",
+    "href": "https://make.3dexperience.3ds.com/",
+    "tasks": [
+      "Migrated an existing application to Vue.js,",
+      "Refactored existing web pages,",
+      "Search engine optimization (SEO),",
+      "Defined and developed new features,",
+      "Built user interfaces,",
+      "Resolved technical issues and bugs,",
+      "Mentored an apprentice."
+    ]
+  },
+  {
+    "title": "Developer",
+    "company": "Inmac-wstore",
+    "year_started": 2014,
+    "year_ended": 2019,
+    "href": "https://www.inmac-wstore.com/",
+    "tasks": [
+      "Developed web applications using Vue.js and .NET Core,",
+      "Installed and configured SQL Server databases,",
+      "Set up continuous integration with Team Foundation Server (TFS),",
+      "Deployed and managed the company intranet using SharePoint,",
+      "Designed and built business reports and dashboards,",
+      "Administered and managed web applications on Internet Information Services (IIS)."
+    ]
+  },
+  {
+    "title": "Developer",
+    "description": "Co-creator and developer of Monkey-Tracking, a freelance initiative for automated cryptocurrency portfolio management.",
+    "year_started": 2018,
+    "year_ended": 2019,
+    "tasks": [
+      "Developed a Nuxt application,",
+      "Implemented a MongoDB database,",
+      "Configured a Docker infrastructure,",
+      "Built a Progressive Web App (PWA),",
+      "Set up continuous integration via GitLab."
+    ]
+  }
+]

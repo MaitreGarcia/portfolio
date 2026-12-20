@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { useI18n } from 'vue-i18n'
 import MyExperiences from '@/components/MyExperiences.vue';
 import MySkills from '@/components/MySkills.vue';
 import MyEducation from '@/components/MyEducation.vue';
@@ -8,9 +9,16 @@ import ToolBar from '@/components/ToolBar.vue';
 import { ComputerDesktopIcon } from '@heroicons/vue/24/solid'
 import MyProjects from '@/components/MyProjects.vue';
 
+const { locale, t } = useI18n()
+
+const cvFiles: Record<string, string> = {
+  fr: '/CV_Leo_Garcia_Canelo_fr.pdf',
+  en: '/CV_Leo_Garcia_Canelo_en.pdf',
+}
 
 const downloadCV = () => {
-  window.open('/CV_Leo_Garcia_Canelo_fr.pdf', '_blank');
+  const cvUrl = cvFiles[locale.value] ?? cvFiles.fr
+  window.open(cvUrl, '_blank')
 }
 </script>
 <template>
@@ -23,7 +31,7 @@ const downloadCV = () => {
       <div class="text-white flex flex-row items-center justify-center gap-1">
         <ComputerDesktopIcon class="w-6 h-6" />
         <h2 class="text-2x">
-          Lead Developer
+          {{ t('header.role') }}
         </h2>
       </div>
     </div>
