@@ -50,6 +50,16 @@ const projectsStore = useProjectsStore()
             </SubHeader>
             <ArrowTopRightOnSquareIcon class="w-5 h-5 text-amber-700 shrink-0" />
           </div>
+          <div
+            v-if="project.tags?.length"
+            class="flex flex-wrap gap-1.5">
+            <span
+              v-for="tag in project.tags"
+              :key="tag"
+              class="inline-flex items-center rounded-full bg-sky-50 px-2.5 py-0.5 text-xs font-medium text-brand-hover ring-1 ring-inset ring-sky-700/15">
+              {{ tag }}
+            </span>
+          </div>
           <p class="text-slate-600 text-sm">
             {{ project.description }}
           </p>

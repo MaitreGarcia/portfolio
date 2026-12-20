@@ -6,14 +6,16 @@
     "year_started": 2024,
     "description": "Lead Developer au service OnlineStore de Dassault Systèmes, expert en développement d'applications web scalables. Responsable de la vision technique et du mentorat d'équipe, je pilote le cycle de vie complet de services critiques, avec une priorité constante sur la qualité du code, la performance et l'expérience client.",
     "href": "https://my.3dexperience.3ds.com/offers/Makers_Sculptor",
+    "tags": ["Vue 3", "TypeScript", "SSR", "FSD", "Node.js", "Vitest", "Cypress", "SonarQube", "Unlighthouse", "Kubernetes", "Docker", "GitLab CI"],
     "tasks": [
-      "Mise en œuvre d’une architecture de rendu côté serveur utilisant Vue3 et TypeScript,",
-      "Mise en place d’une architecture de projet Front-End FSD (Feature-Sliced Design),",
-      "Conception et déploiement d’une architecture Node.js basée sur des microservices,",
-      "Définition et mise en œuvre d’une stratégie de tests unitaires et de bout en bout (Vitest et Cypress),",
-      "Gestion d’une infrastructure DevOps et d’un pipeline d’intégration continue (CI) avec GitLab CI,",
-      "Gestion budgétaire et optimisation des coûts des services,",
-      "Déploiement de plans d’infrastructure utilisant Kubernetes et Docker."
+      "Conception et mise en œuvre d’une architecture Front-End SSR (Vue 3, TypeScript) structurée en FSD (Feature-Sliced Design),",
+      "Conception et déploiement d’une architecture back-end Node.js basée sur des microservices,",
+      "Définition d’une stratégie qualité complète : tests unitaires et E2E (Vitest, Cypress), suivi de la couverture de code et intégration du projet dans SonarQube,",
+      "Automatisation des contrôles qualité et performance en CI : script de validation de l’architecture FSD et audits Unlighthouse avec quality gates,",
+      "Mise en place d’une CI entièrement mockée avec Cypress permettant de tester intégralement le site avant la phase QA,",
+      "Gestion DevOps, pipeline CI/CD GitLab CI et déploiements d’infrastructure avec Docker et Kubernetes,",
+      "Partage de connaissances, mentorat et montée en compétences de l’équipe et des collaborateurs transverses,",
+      "Gestion budgétaire et optimisation des coûts des services."
     ]
   },
   {
@@ -24,8 +26,9 @@
     "year_ended": 2024,
     "description": "Ingénieur manager d'une équipe composée de 5 personnes pour l'application Marketplace Make",
     "href": "https://make.3dexperience.3ds.com/",
+    "tags": ["Vue 3", "SSR", "SEO", "Management"],
     "tasks": [
-      "Migration de l’application Vue2 vers Vue3,",
+      "Migration de l’application Vue 2 vers Vue 3,",
       "Mise en œuvre d’une architecture de rendu côté serveur,",
       "Optimisation pour les moteurs de recherche (SEO),",
       "Définition et développement des nouvelles fonctionnalités,",
@@ -33,7 +36,7 @@
       "Management d’équipe et élaboration d’un plan stratégique commun,",
       "Recrutement et gestion de crise,",
       "Élaboration d’un plan d’augmentation des salaires,",
-      "Définition d’un plan de formation et de développement des compétences des collaborateurs."
+      "Partage de connaissances au sein de l’équipe et avec les équipes partenaires, et définition d’un plan de formation et de développement des compétences des collaborateurs."
     ]
   },
   {
@@ -44,6 +47,7 @@
     "year_ended": 2023,
     "description": "Développeur de l'application Make de Dassault Systèmes",
     "href": "https://make.3dexperience.3ds.com/",
+    "tags": ["Vue.js", "JavaScript", "RequireJS", "SEO", "Three.js"],
     "tasks": [
       "Migration d’une application existante vers la technologie VueJS,",
       "Refactoring des pages web existantes,",
@@ -51,7 +55,7 @@
       "Définition et développement de nouvelles fonctionnalités,",
       "Création d’interfaces utilisateur,",
       "Résolution de problèmes techniques (bugs),",
-      "Encadrement d’un apprenti."
+      "Partage de connaissances avec les membres de l’équipe et encadrement d’un apprenti."
     ]
   },
   {
@@ -60,6 +64,7 @@
     "year_started": 2014,
     "year_ended": 2019,
     "href": "https://www.inmac-wstore.com/",
+    "tags": ["Vue.js", ".NET Core", "SQL Server", "SharePoint", "IIS", "TFS"],
     "tasks": [
       "Développement d’applications Web utilisant VueJS et .NET Core,",
       "Installation et configuration de base de données SQL Server,",
@@ -74,6 +79,7 @@
     "description": "Co-créateur et développeur du projet Monkey-Tracking, une initiative freelance de gestion automatisée de portefeuille de cryptomonnaies.",
     "year_started": 2018,
     "year_ended": 2019,
+    "tags": ["Nuxt", "MongoDB", "Docker", "PWA", "GitLab CI"],
     "tasks": [
       "Développement d’une application Nuxt,",
       "Mise en œuvre d’une base de données MongoDB,",

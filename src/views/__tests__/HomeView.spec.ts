@@ -27,11 +27,16 @@ describe('HomeView', () => {
     expect(wrapper.text()).toContain('Projets')
     expect(wrapper.text()).toContain('Compétences')
     expect(wrapper.text()).toContain('Formation')
+    expect(wrapper.find('footer a[href="mailto:garciacanelo.leo14@gmail.com"]').exists()).toBe(true)
+    expect(
+      wrapper.find('footer a[href="https://www.linkedin.com/in/l%C3%A9o-garcia-canelo"]').exists()
+    ).toBe(true)
 
     await wrapper.find('button[aria-label="Passer en anglais"]').trigger('click')
 
     expect(wrapper.text()).toContain('About me')
     expect(wrapper.text()).toContain('Experiences')
+    expect(wrapper.text()).toContain('2024 – Present')
     expect(wrapper.text()).toContain('Projects')
     expect(wrapper.text()).toContain('Skills')
     expect(wrapper.text()).toContain('Education')

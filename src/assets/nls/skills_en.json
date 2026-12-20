@@ -5,19 +5,14 @@
     "category": "JavaScript"
   },
   {
-    "title": "VueJS",
+    "title": "TypeScript",
     "level": 2,
     "category": "JavaScript"
   },
   {
-    "title": "React",
-    "level": 1,
-    "category": "JavaScript"
-  },
-  {
-    "title": "Tailwind",
+    "title": "Vue.js (Vue 2 / Vue 3)",
     "level": 2,
-    "category": "Web"
+    "category": "JavaScript"
   },
   {
     "title": "Nuxt",
@@ -25,13 +20,28 @@
     "category": "JavaScript"
   },
   {
-    "title": "NodeJs",
+    "title": "Pinia",
+    "level": 2,
+    "category": "JavaScript"
+  },
+  {
+    "title": "Node.js",
+    "level": 2,
+    "category": "JavaScript"
+  },
+  {
+    "title": "Three.js",
     "level": 2,
     "category": "JavaScript"
   },
   {
     "title": "RequireJS",
     "level": 2,
+    "category": "JavaScript"
+  },
+  {
+    "title": "React",
+    "level": 1,
     "category": "JavaScript"
   },
   {
@@ -45,12 +55,32 @@
     "category": "Web"
   },
   {
+    "title": "Tailwind CSS",
+    "level": 2,
+    "category": "Web"
+  },
+  {
+    "title": "SSR & SEO",
+    "level": 2,
+    "category": "Web"
+  },
+  {
+    "title": "FSD Architecture",
+    "level": 2,
+    "category": "Web"
+  },
+  {
+    "title": "PWA",
+    "level": 1,
+    "category": "Web"
+  },
+  {
     "title": "ASP.NET",
     "level": 1,
     "category": "Microsoft"
   },
   {
-    "title": ".NET",
+    "title": ".NET Core",
     "level": 1,
     "category": "Microsoft"
   },
@@ -65,17 +95,17 @@
     "category": "Microsoft"
   },
   {
+    "title": "IIS",
+    "level": 1,
+    "category": "Microsoft"
+  },
+  {
     "title": "Docker",
     "level": 2,
     "category": "Tools"
   },
   {
-    "title": "TypeScript",
-    "level": 2,
-    "category": "Tools"
-  },
-  {
-    "title": "Figma",
+    "title": "Kubernetes",
     "level": 2,
     "category": "Tools"
   },
@@ -85,13 +115,28 @@
     "category": "Tools"
   },
   {
-    "title": "Unlighthouse",
-    "level": 1,
+    "title": "GitHub Actions",
+    "level": 2,
     "category": "Tools"
   },
   {
-    "title": "AI (Cursor, T3 Code)",
+    "title": "Vite",
     "level": 2,
+    "category": "Tools"
+  },
+  {
+    "title": "Figma",
+    "level": 2,
+    "category": "Tools"
+  },
+  {
+    "title": "AI (Cursor, T3 Code, Antigravity)",
+    "level": 2,
+    "category": "Tools"
+  },
+  {
+    "title": "MongoDB",
+    "level": 1,
     "category": "Tools"
   },
   {
@@ -106,6 +151,16 @@
   },
   {
     "title": "Page Objects",
+    "level": 2,
+    "category": "Testing"
+  },
+  {
+    "title": "SonarQube",
+    "level": 2,
+    "category": "Testing"
+  },
+  {
+    "title": "Unlighthouse",
     "level": 2,
     "category": "Testing"
   },

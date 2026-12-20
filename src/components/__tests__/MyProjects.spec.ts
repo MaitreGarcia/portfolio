@@ -22,6 +22,7 @@ describe('MyProjects', () => {
         image: 'https://example.com/portfolio.webp',
         url: 'https://example.com/portfolio',
         description: 'Personal portfolio site',
+        tags: ['Vue 3', 'Tailwind'],
         features: ['Vue 3', 'Vitest'],
       },
       {
@@ -49,6 +50,7 @@ describe('MyProjects', () => {
     expect(cards[0].find('img').attributes('src')).toBe('https://example.com/portfolio.webp')
     expect(cards[0].text()).toContain('Portfolio App')
     expect(cards[0].text()).toContain('Personal portfolio site')
+    expect(cards[0].text()).toContain('Tailwind')
     expect(cards[0].text()).toContain('Vitest')
 
     expect(cards[1].find('img').exists()).toBe(false)

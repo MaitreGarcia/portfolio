@@ -5,6 +5,7 @@
     "image": "https://ik.imagekit.io/7gl7a1msg/onlinestore.webp",
     "url": "https://my.3dexperience.3ds.com/offers/Makers_Sculptor",
     "description": "Le store en ligne de Dassault Systèmes pour l'achat des solutions 3DS telles que SOLIDWORKS ou CATIA",
+    "tags": ["Vue 3", "TypeScript", "SSR", "FSD", "Node.js"],
     "features": [
       "Gestion des produits",
       "Gestion du panier d'achat",
@@ -19,11 +20,27 @@
     "image": "https://ik.imagekit.io/7gl7a1msg/make.webp",
     "url": "https://make.3dexperience.3ds.com/",
     "description": "Marketplace de mise en relation de services d'impression / création avec des clients en ligne",
+    "tags": ["Vue 3", "Three.js", "SSR", "SOLIDWORKS"],
     "features": [
       "Gestion du panier d'achat",
       "Configuration des spécifications d'une demande de création (Impression 3D, Usinage, Découpe, etc.)",
       "Visualisation de produits en 3D via ThreeJS",
       "Mode de compatibilité add-in SOLIDWORKS"
+    ]
+  },
+  {
+    "title": "Portfolio Personnel",
+    "id": "portfolio",
+    "url": "https://github.com/MaitreGarcia/portfolio",
+    "description": "Mon site portfolio et CV interactif bilingue (FR/EN), conçu avec un focus sur la qualité de code, les performances et les bonnes pratiques modernes.",
+    "tags": ["Vue 3", "TypeScript", "Vite", "Tailwind CSS", "Pinia", "vue-i18n", "Vitest", "GitHub Actions", "IA / Antigravity"],
+    "features": [
+      "Développé avec Vue 3, TypeScript, Pinia et Tailwind CSS v4",
+      "Internationalisation complète français / anglais via vue-i18n avec CV PDF téléchargeables",
+      "Suite de tests unitaires (Vitest & Vue Test Utils) et tests E2E (Cypress)",
+      "Intégration continue automatisée avec GitHub Actions (lint, type-check, tests et build)",
+      "Bundlé avec Vite et suivi d'audience via Vercel Analytics",
+      "Conçu et amélioré avec l'assistance de l'IA (Antigravity)"
     ]
   }
 ]

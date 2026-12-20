@@ -5,4 +5,5 @@ export type IProject = {
   url: string,
   description: string
   features: string[]
+  tags?: string[]
 }

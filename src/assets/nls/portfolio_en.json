@@ -4,15 +4,24 @@
   },
   "toolbar": {
     "visitGithub": "Visit GitHub",
+    "visitLinkedin": "Visit LinkedIn",
     "downloadCv": "Download CV",
     "switchLanguage": "Switch to French"
   },
+  "nav": {
+    "about": "About",
+    "experiences": "Experiences",
+    "projects": "Projects",
+    "skills": "Skills",
+    "education": "Education"
+  },
   "about": {
     "title": "About me",
-    "description": "Building cutting-edge technical projects is a passion that drives me every day. I also enjoy mentoring and helping my teams grow. Facing tomorrow's challenges, I strive to combine my love for code with a greener and more efficient approach to technology."
+    "description": "Building cutting-edge technical projects is a passion that drives me every day. I also enjoy mentoring and helping my teams grow. Passionate about automation—whether crafting GitLab CI pipelines or optimizing factories in games like Satisfactory and Factorio—I strive to combine my love for code with a greener and more efficient approach to technology."
   },
   "experiences": {
-    "title": "Experiences"
+    "title": "Experiences",
+    "present": "Present"
   },
   "projects": {
     "title": "Projects"
@@ -27,10 +36,9 @@
   "education": {
     "title": "Education"
   },
-  "discoverProject": {
-    "label": "Discover the project"
-  },
-  "workInProgress": {
-    "label": "Work in progress"
+  "footer": {
+    "contact": "Get in touch",
+    "downloadCv": "Download my CV",
+    "rights": "All rights reserved."
   }
 }
