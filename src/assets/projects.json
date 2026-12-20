@@ -4,12 +4,12 @@
     "id": "3dsonlinestore",
     "image": "https://ik.imagekit.io/7gl7a1msg/onlinestore.webp",
     "url": "https://my.3dexperience.3ds.com/offers/Makers_Sculptor",
-    "description": "Le store en ligne de Dassault Systemes pour l'achats des solutions 3DS tel que SolidWorks ou Catia",
+    "description": "Le store en ligne de Dassault Systèmes pour l'achat des solutions 3DS telles que SOLIDWORKS ou CATIA",
     "features": [
       "Gestion des produits",
       "Gestion du panier d'achat",
-      "Pensé et crée pour une grande quantité d'utilisateurs",
-      "Optimisé pour les performances lighthouse",
+      "Pensé et créé pour une grande quantité d'utilisateurs",
+      "Optimisé pour les performances Lighthouse",
       "Structure de code FSD"
     ]
   },
@@ -18,12 +18,12 @@
     "id": "3dsmake",
     "image": "https://ik.imagekit.io/7gl7a1msg/make.webp",
     "url": "https://make.3dexperience.3ds.com/",
-    "description": "Marketplace de mise en relation de services d'impression / création à des clients en ligne",
+    "description": "Marketplace de mise en relation de services d'impression / création avec des clients en ligne",
     "features": [
       "Gestion du panier d'achat",
-      "Configuration d'une specification d'une demande de création (Impression 3D, Usinage, Découpe, ect...)",
+      "Configuration des spécifications d'une demande de création (Impression 3D, Usinage, Découpe, etc.)",
       "Visualisation de produits en 3D via ThreeJS",
-      "Mode de compatibilité addin Solidworks"
+      "Mode de compatibilité add-in SOLIDWORKS"
     ]
   }
 ]

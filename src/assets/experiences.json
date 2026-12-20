@@ -1,6 +1,6 @@
 [
   {
-    "title": "Lead developper - OnlineStore",
+    "title": "Lead Developer - OnlineStore",
     "project": "3dsonlinestore",
     "company": "Dassault Systèmes",
     "year_started": 2024,
@@ -8,7 +8,7 @@
     "href": "https://my.3dexperience.3ds.com/offers/Makers_Sculptor",
     "tasks": [
       "Mise en œuvre d’une architecture de rendu côté serveur utilisant Vue3 et TypeScript,",
-      "Mise en place d’une architecture de projet Front-End FSD (Feature Slide Design),",
+      "Mise en place d’une architecture de projet Front-End FSD (Feature-Sliced Design),",
       "Conception et déploiement d’une architecture Node.js basée sur des microservices,",
       "Définition et mise en œuvre d’une stratégie de tests unitaires et de bout en bout (Vitest et Cypress),",
       "Gestion d’une infrastructure DevOps et d’un pipeline d’intégration continue (CI) avec GitLab CI,",
@@ -22,7 +22,7 @@
     "company": "Dassault Systèmes",
     "year_started": 2023,
     "year_ended": 2024,
-    "description": "Ingénieur manager d'équipe composé de 5 personnes pour l'application Marketplace Make",
+    "description": "Ingénieur manager d'une équipe composée de 5 personnes pour l'application Marketplace Make",
     "href": "https://make.3dexperience.3ds.com/",
     "tasks": [
       "Migration de l’application Vue2 vers Vue3,",
@@ -42,14 +42,14 @@
     "company": "Dassault Systèmes",
     "year_started": 2019,
     "year_ended": 2023,
-    "description": "Développeur de l'application Make de Dassault Systemes",
+    "description": "Développeur de l'application Make de Dassault Systèmes",
     "href": "https://make.3dexperience.3ds.com/",
     "tasks": [
       "Migration d’une application existante vers la technologie VueJS,",
       "Refactoring des pages web existantes,",
       "Optimisation pour les moteurs de recherche (SEO),",
       "Définition et développement de nouvelles fonctionnalités,",
-      "Création d’interfaces utilisateurs,",
+      "Création d’interfaces utilisateur,",
       "Résolution de problèmes techniques (bugs),",
       "Encadrement d’un apprenti."
     ]
@@ -61,7 +61,7 @@
     "year_ended": 2019,
     "href": "https://www.inmac-wstore.com/",
     "tasks": [
-      "Développement d’applications Web utilisant VueJS et .Net Core,",
+      "Développement d’applications Web utilisant VueJS et .NET Core,",
       "Installation et configuration de base de données SQL Server,",
       "Mise en œuvre d’un processus d’intégration continue avec Team Foundation Server (TFS),",
       "Déploiement et gestion de l’intranet de l’entreprise à l’aide de SharePoint,",
