@@ -25,8 +25,8 @@ const { t } = useI18n()
     </a>
     <button @click="$emit('download-cv')"
       :aria-label="t('toolbar.downloadCv')"
-      class="cursor-pointer border-2 rounded-full p-2 flex items-center justify-center transform-gpu hover:scale-110 transition-transform smooth-enter-right">
-      <ArrowDownTrayIcon class="w-6 h-6" />
+      class="cursor-pointer bg-amber-500 hover:bg-amber-400 text-brand-dark rounded-full p-2.5 flex items-center justify-center shadow-sm transform-gpu hover:scale-110 transition-all smooth-enter-right">
+      <ArrowDownTrayIcon class="w-5 h-5" />
     </button>
   </div>
 </template>

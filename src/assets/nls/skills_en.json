@@ -70,7 +70,7 @@
     "category": "Tools"
   },
   {
-    "title": "Typescript",
+    "title": "TypeScript",
     "level": 2,
     "category": "Tools"
   },
@@ -87,6 +87,11 @@
   {
     "title": "Unlighthouse",
     "level": 1,
+    "category": "Tools"
+  },
+  {
+    "title": "AI (Cursor, T3 Code)",
+    "level": 2,
     "category": "Tools"
   },
   {

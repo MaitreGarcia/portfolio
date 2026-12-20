@@ -90,6 +90,11 @@
     "category": "Outils"
   },
   {
+    "title": "IA (Cursor, T3 Code)",
+    "level": 2,
+    "category": "Outils"
+  },
+  {
     "title": "Cypress",
     "level": 2,
     "category": "Testing"

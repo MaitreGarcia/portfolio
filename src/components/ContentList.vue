@@ -12,7 +12,7 @@ const { items } = defineProps<{
       :key="`${item.prepend ?? ''}-${item.label}-${index}`"
       class="line-clamp-2">
       <span v-if="item.prepend"
-        class="text-stone-600 font-thin">
+        class="text-amber-700 font-semibold">
         {{ item.prepend }}
       </span>
       - {{ item?.label }}

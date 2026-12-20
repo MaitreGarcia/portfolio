@@ -22,24 +22,24 @@ const downloadCV = () => {
 }
 </script>
 <template>
-  <header class="flex flex-col bg-blue-600 p-4 w-full justify-center items-center h-[300px] gap-2">
+  <header class="flex flex-col bg-brand p-6 w-full justify-center items-center h-[300px] gap-3">
     <img src="https://ik.imagekit.io/7gl7a1msg/profile.webp"
       alt="Léo Garcia Canelo"
-      class="rounded-full h-40 w-40 mx-auto" />
-    <div class="smooth-enter-top flex flex-col justify-center items-center">
-      <h1 class="text-white text-3xl"><b>Léo</b> Garcia Canelo</h1>
-      <div class="text-white flex flex-row items-center justify-center gap-1">
-        <ComputerDesktopIcon class="w-6 h-6" />
-        <h2 class="text-2x">
+      class="rounded-full h-40 w-40 mx-auto ring-4 ring-amber-400/80 shadow-lg object-cover" />
+    <div class="smooth-enter-top flex flex-col justify-center items-center gap-1">
+      <h1 class="text-white text-3xl tracking-tight"><b>Léo</b> Garcia Canelo</h1>
+      <div class="text-sky-100/90 flex flex-row items-center justify-center gap-1.5">
+        <ComputerDesktopIcon class="w-5 h-5 text-amber-400" />
+        <h2 class="text-xl font-light tracking-wide">
           {{ t('header.role') }}
         </h2>
       </div>
     </div>
   </header>
-  <div class="bg-blue-600 w-full sticky top-0 text-white z-10">
+  <div class="bg-brand w-full sticky top-0 text-white z-10 shadow-sm">
     <ToolBar @download-cv="downloadCV" />
   </div>
-  <main class="flex flex-col gap-5 p-4 max-w-screen-lg mx-auto">
+  <main class="flex flex-col gap-8 px-4 py-8 max-w-screen-lg mx-auto">
     <AboutMe />
     <MyExperiences />
     <MyProjects />
