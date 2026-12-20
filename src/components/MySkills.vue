@@ -17,6 +17,7 @@ const skillsStore = useSkillsStore();
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
       <Card href="#"
         v-for="(skills, category) in skillsStore.skillsByCategory"
+        :key="category"
         class="items-baseline">
         <div class="flex flex-col w-full gap-2 p-5">
           <SubHeader>{{ category }}</SubHeader>

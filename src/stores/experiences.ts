@@ -1,4 +1,4 @@
-import { ref, computed } from 'vue'
+import { ref } from 'vue'
 import { defineStore } from 'pinia'
 
 import json_experiences from '@/assets/experiences.json' with { type: 'JSON' };

@@ -18,6 +18,7 @@ const projectsStore = useProjectsStore()
     </SubTitle>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
       <Card v-for="project in projectsStore.projects"
+        :key="project.id ?? project.title"
         :href="project.url"
         :id="project.id"
         class="gap-4">

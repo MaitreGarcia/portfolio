@@ -1,4 +1,7 @@
 <script lang="ts" setup>
+defineOptions({
+  name: 'PortfolioCard',
+})
 
 const { href, reverse = false } = defineProps<{
   href?: string,

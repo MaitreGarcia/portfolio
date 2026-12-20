@@ -8,7 +8,8 @@ const { items } = defineProps<{
 </script>
 <template>
   <ul>
-    <li v-for="item in items"
+    <li v-for="(item, index) in items"
+      :key="`${item.prepend ?? ''}-${item.label}-${index}`"
       class="line-clamp-2">
       <span v-if="item.prepend"
         class="text-stone-600 font-thin">

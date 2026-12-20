@@ -10,13 +10,13 @@ export const useSkillsStore = defineStore('skills', {
   }),
   getters: {
     skillsByCategory: (state) => {
-      return state.skills.reduce((acc: any, el: Skill) => {
-        if(!acc[el.category]) {
+      return state.skills.reduce<Record<string, Skill[]>>((acc, el: Skill) => {
+        if (!acc[el.category]) {
           acc[el.category] = []
         }
         acc[el.category].push(el)
-        return acc;
-      }, {}) as Record<string, Skill[]>
+        return acc
+      }, {})
     },
   }
 })
