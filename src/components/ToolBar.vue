@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { ArrowDownTrayIcon } from '@heroicons/vue/24/solid'
+import { ArrowDownTrayIcon, EnvelopeIcon } from '@heroicons/vue/24/solid'
 import LanguageSelector from './LanguageSelector.vue'
 
 defineEmits<{
@@ -35,6 +35,12 @@ const navItems = computed(() => [
       </a>
     </nav>
     <div class="flex flex-row items-center gap-2 smooth-enter-right">
+      <RouterLink
+        to="/pro"
+        class="inline-flex items-center gap-1.5 rounded-full border border-amber-400/70 text-amber-300 hover:bg-amber-400/15 font-medium px-3 py-1.5 text-sm transition-colors">
+        <EnvelopeIcon class="w-4 h-4" />
+        <span class="hidden sm:inline">{{ t('toolbar.contactPro') }}</span>
+      </RouterLink>
       <a href="https://www.linkedin.com/in/l%C3%A9o-garcia-canelo"
         target="_blank"
         rel="noopener noreferrer"

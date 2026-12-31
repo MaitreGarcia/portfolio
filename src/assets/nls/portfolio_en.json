@@ -6,7 +6,8 @@
     "visitGithub": "Visit GitHub",
     "visitLinkedin": "Visit LinkedIn",
     "downloadCv": "Download CV",
-    "switchLanguage": "Switch to French"
+    "switchLanguage": "Switch to French",
+    "contactPro": "Contact / Pro"
   },
   "nav": {
     "about": "About",
@@ -40,5 +41,78 @@
     "contact": "Get in touch",
     "downloadCv": "Download my CV",
     "rights": "All rights reserved."
+  },
+  "pro": {
+    "backToPortfolio": "Back to CV",
+    "badge": "Available for consulting & missions",
+    "title": "Web Architecture, Quality & Automation",
+    "subtitle": "Custom websites and web applications, scalable Vue 3 / TypeScript architecture, CI/CD automation, and hands-on team mentoring across my areas of expertise.",
+    "ctaPrimary": "Discuss your project",
+    "ctaSecondary": "View my resume",
+    "servicesTitle": "Services",
+    "services": {
+      "architecture": {
+        "title": "Custom Websites & Web Apps",
+        "description": "Building tailored websites and custom web applications with Vue 3 & TypeScript (SSR, FSD), Vue 2 to Vue 3 migrations, and web performance optimization."
+      },
+      "quality": {
+        "title": "Quality, Testing & CI/CD",
+        "description": "End-to-end testing strategies (Vitest, Cypress), fully mocked CI pipelines before QA, SonarQube setup, and Unlighthouse audits with quality gates."
+      },
+      "leadership": {
+        "title": "Tech Leadership & Team Mentoring",
+        "description": "Hands-on team mentoring across my core areas of expertise (Vue 3, TypeScript, FSD architecture, testing, CI/CD), architecture reviews, and upskilling on critical products."
+      },
+      "fullstack": {
+        "title": "Full-Stack & Cloud Delivery",
+        "description": "Node.js microservices, Docker & Kubernetes deployments, GitLab CI / GitHub Actions automation, and infrastructure cost optimization."
+      }
+    },
+    "processTitle": "How we work together",
+    "process": {
+      "step1": {
+        "title": "1. Discovery call",
+        "description": "A free introductory call to understand your technical challenges, goals, and timeline."
+      },
+      "step2": {
+        "title": "2. Proposal & roadmap",
+        "description": "A clear action plan covering scope, deliverables, milestones, and transparent pricing."
+      },
+      "step3": {
+        "title": "3. Delivery & handover",
+        "description": "Iterative delivery with tested code, documentation, and knowledge transfer so your team stays autonomous."
+      }
+    },
+    "contactTitle": "Get in touch",
+    "contactSubtitle": "Have a project, an audit, or a team mentoring need? Send me a message and I will get back to you promptly.",
+    "directContactTitle": "Direct contact",
+    "form": {
+      "name": "Full name",
+      "namePlaceholder": "Jane Doe",
+      "email": "Work email",
+      "emailPlaceholder": "jane{'@'}company.com",
+      "company": "Company (optional)",
+      "companyPlaceholder": "Your company name",
+      "service": "How can I help?",
+      "servicesOptions": {
+        "architecture": "Custom Website / Web Application (Vue 3, TypeScript)",
+        "quality": "Quality, Testing (Vitest/Cypress) & CI/CD Audit",
+        "leadership": "Tech Leadership / Team Mentoring",
+        "fullstack": "Full-Stack / Microservices Project",
+        "other": "Other inquiry"
+      },
+      "message": "Your message",
+      "messagePlaceholder": "Briefly describe your project, goals, and timeline...",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "sentTitle": "Message sent successfully!",
+      "sentDescription": "Thank you for reaching out. I will get back to you promptly.",
+      "sendError": "Automatic delivery is temporarily unavailable. You can open your email client or copy your message below.",
+      "openMailClient": "Open email client",
+      "copyMessage": "Copy message",
+      "copied": "Copied!",
+      "reset": "Send another message",
+      "errorRequired": "Please enter your name, a valid email address, and your message."
+    }
   }
 }
