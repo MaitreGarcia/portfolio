@@ -40,6 +40,7 @@
   "footer": {
     "contact": "Me contacter",
     "downloadCv": "Télécharger mon CV",
+    "legal": "Mentions légales",
     "rights": "Tous droits réservés."
   },
   "pro": {
@@ -49,6 +50,7 @@
     "subtitle": "Création de sites web et d'applications sur mesure, architecture Vue 3 / TypeScript scalable, automatisation CI/CD et mentorat d'équipes sur mes domaines d'expertise.",
     "ctaPrimary": "Discuter de votre projet",
     "ctaSecondary": "Voir mon parcours",
+    "bookCall": "Réserver un appel (30 min)",
     "servicesTitle": "Mes prestations",
     "services": {
       "architecture": {
@@ -114,5 +116,17 @@
       "reset": "Nouveau message",
       "errorRequired": "Veuillez remplir votre nom, un email valide et votre message."
     }
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "subtitle": "Informations légales et politique de confidentialité du site leogarciacanelo.fr",
+    "publisherTitle": "Éditeur du site",
+    "publisherBody": "Le présent site (leogarciacanelo.fr) est édité par Léo Garcia Canelo, Lead Developer, domicilié en France.",
+    "hostingTitle": "Hébergement",
+    "hostingBody": "Le site est hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (https://vercel.com). Le nom de domaine est enregistré auprès d'OVHcloud SAS, 2 rue Kellermann, 59100 Roubaix, France.",
+    "ipTitle": "Propriété intellectuelle",
+    "ipBody": "L'ensemble des contenus présents sur ce site (textes, structure, code source, visuels) est la propriété de Léo Garcia Canelo, sauf mention contraire. Toute reproduction sans autorisation préalable est interdite.",
+    "privacyTitle": "Données personnelles & RGPD",
+    "privacyBody": "Les informations saisies dans le formulaire de contact de la page /pro (nom, email, entreprise, message) sont utilisées uniquement pour répondre à votre demande et ne sont jamais cédées ni revendues à des tiers. Elles sont transmises de manière sécurisée via Resend. La mesure d'audience est assurée par Vercel Analytics, sans cookie publicitaire ni suivi intrusif. Conformément au RGPD, vous pouvez demander l'accès, la rectification ou la suppression de vos données à tout moment en écrivant à l'adresse ci-dessous."
   }
 }

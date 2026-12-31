@@ -102,8 +102,11 @@ const currentYear = new Date().getFullYear()
           </button>
         </div>
       </div>
-      <div class="border-t border-white/15 pt-4 text-center text-xs text-sky-100/70">
-        © {{ currentYear }} Léo Garcia Canelo. {{ t('footer.rights') }}
+      <div class="border-t border-white/15 pt-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-sky-100/70">
+        <span>© {{ currentYear }} Léo Garcia Canelo. {{ t('footer.rights') }}</span>
+        <RouterLink to="/mentions-legales" class="hover:text-white underline-offset-4 hover:underline transition-colors">
+          {{ t('footer.legal') }}
+        </RouterLink>
       </div>
     </div>
   </footer>

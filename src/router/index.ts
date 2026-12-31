@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import ProView from '../views/ProView.vue'
+import LegalView from '../views/LegalView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -20,6 +21,11 @@ const router = createRouter({
       path: '/pro',
       name: 'pro',
       component: ProView,
+    },
+    {
+      path: '/mentions-legales',
+      name: 'legal',
+      component: LegalView,
     },
   ],
 })

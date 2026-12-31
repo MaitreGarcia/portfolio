@@ -40,6 +40,7 @@
   "footer": {
     "contact": "Get in touch",
     "downloadCv": "Download my CV",
+    "legal": "Legal notice",
     "rights": "All rights reserved."
   },
   "pro": {
@@ -49,6 +50,7 @@
     "subtitle": "Custom websites and web applications, scalable Vue 3 / TypeScript architecture, CI/CD automation, and hands-on team mentoring across my areas of expertise.",
     "ctaPrimary": "Discuss your project",
     "ctaSecondary": "View my resume",
+    "bookCall": "Book a 30-min call",
     "servicesTitle": "Services",
     "services": {
       "architecture": {
@@ -114,5 +116,17 @@
       "reset": "Send another message",
       "errorRequired": "Please enter your name, a valid email address, and your message."
     }
+  },
+  "legal": {
+    "title": "Legal Notice",
+    "subtitle": "Legal information and privacy policy for leogarciacanelo.fr",
+    "publisherTitle": "Publisher",
+    "publisherBody": "This website (leogarciacanelo.fr) is published by Léo Garcia Canelo, Lead Developer, based in France.",
+    "hostingTitle": "Hosting",
+    "hostingBody": "This website is hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA (https://vercel.com). The domain name is registered with OVHcloud SAS, 2 rue Kellermann, 59100 Roubaix, France.",
+    "ipTitle": "Intellectual Property",
+    "ipBody": "All content on this website (text, layout, source code, and visuals) is the property of Léo Garcia Canelo unless otherwise stated. Any unauthorized reproduction is prohibited.",
+    "privacyTitle": "Personal Data & GDPR",
+    "privacyBody": "Information submitted via the /pro contact form (name, email, company, message) is used solely to respond to your inquiry and is never sold or shared with third parties for marketing. Messages are delivered securely via Resend. Traffic analytics are collected via privacy-friendly Vercel Analytics without advertising cookies. Under GDPR, you may request access, correction, or deletion of your data at any time by writing to the email address below."
   }
 }
