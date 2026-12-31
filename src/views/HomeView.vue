@@ -8,6 +8,7 @@ import ToolBar from '@/components/ToolBar.vue'
 import MyProjects from '@/components/MyProjects.vue'
 
 import { ArrowDownTrayIcon, ComputerDesktopIcon, EnvelopeIcon } from '@heroicons/vue/24/solid'
+import { CONTACT_EMAIL, GITHUB_URL, LINKEDIN_URL } from '@/config/contact'
 
 const { locale, t } = useI18n()
 
@@ -66,21 +67,27 @@ const currentYear = new Date().getFullYear()
           <div class="text-sm text-sky-100/80">{{ t('header.role') }}</div>
         </div>
         <div class="flex flex-wrap items-center justify-center gap-3">
+          <RouterLink
+            to="/pro#contact"
+            class="inline-flex items-center gap-2 rounded-full border border-amber-400/70 text-amber-300 hover:bg-amber-400/15 font-medium px-4 py-2 text-sm transition-colors">
+            <EnvelopeIcon class="w-4 h-4" />
+            <span>{{ t('footer.contact') }}</span>
+          </RouterLink>
           <a
-            href="mailto:garciacanelo.leo14@gmail.com"
+            :href="`mailto:${CONTACT_EMAIL}`"
             class="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm text-white hover:bg-white/10 transition-colors">
             <EnvelopeIcon class="w-4 h-4 text-amber-400" />
-            <span>garciacanelo.leo14@gmail.com</span>
+            <span>{{ CONTACT_EMAIL }}</span>
           </a>
           <a
-            href="https://www.linkedin.com/in/l%C3%A9o-garcia-canelo"
+            :href="LINKEDIN_URL"
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm text-white hover:bg-white/10 transition-colors">
             <span>LinkedIn</span>
           </a>
           <a
-            href="https://github.com/MaitreGarcia"
+            :href="GITHUB_URL"
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center gap-2 rounded-full border border-white/25 px-4 py-2 text-sm text-white hover:bg-white/10 transition-colors">

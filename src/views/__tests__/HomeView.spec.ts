@@ -4,7 +4,9 @@ import { createPinia, setActivePinia } from 'pinia'
 import HomeView from '../HomeView.vue'
 import SubTitle from '@/components/SubTitle.vue'
 import SubHeader from '@/components/SubHeader.vue'
+import router from '@/router'
 import { i18n, setLocale } from '@/i18n'
+import { CONTACT_EMAIL } from '@/config/contact'
 
 describe('HomeView', () => {
   beforeEach(() => {
@@ -15,7 +17,7 @@ describe('HomeView', () => {
   it('renders the header and all portfolio sections in French and switches to English', async () => {
     const wrapper = mount(HomeView, {
       global: {
-        plugins: [i18n],
+        plugins: [i18n, router],
         components: { SubTitle, SubHeader },
       },
     })
@@ -27,7 +29,7 @@ describe('HomeView', () => {
     expect(wrapper.text()).toContain('Projets')
     expect(wrapper.text()).toContain('Compétences')
     expect(wrapper.text()).toContain('Formation')
-    expect(wrapper.find('footer a[href="mailto:garciacanelo.leo14@gmail.com"]').exists()).toBe(true)
+    expect(wrapper.find(`footer a[href="mailto:${CONTACT_EMAIL}"]`).exists()).toBe(true)
     expect(
       wrapper.find('footer a[href="https://www.linkedin.com/in/l%C3%A9o-garcia-canelo"]').exists()
     ).toBe(true)
@@ -48,7 +50,7 @@ describe('HomeView', () => {
 
     const wrapper = mount(HomeView, {
       global: {
-        plugins: [i18n],
+        plugins: [i18n, router],
         components: { SubTitle, SubHeader },
       },
     })

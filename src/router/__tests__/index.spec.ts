@@ -8,4 +8,11 @@ describe('router', () => {
     expect(resolved.name).toBe('home')
     expect(resolved.matched).toHaveLength(1)
   })
+
+  it('resolves /pro to the pro route', () => {
+    const resolved = router.resolve('/pro')
+
+    expect(resolved.name).toBe('pro')
+    expect(resolved.matched).toHaveLength(1)
+  })
 })

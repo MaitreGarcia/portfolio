@@ -1,6 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { mount } from '@vue/test-utils'
 import ToolBar from '../ToolBar.vue'
+import router from '@/router'
 import { i18n, setLocale } from '@/i18n'
 
 describe('ToolBar', () => {
@@ -8,12 +9,15 @@ describe('ToolBar', () => {
     setLocale('fr')
   })
 
-  it('renders the GitHub link, language selector, and localized labels', () => {
+  it('renders the GitHub link, LinkedIn link, Pro contact button, language selector, and nav links', () => {
     const wrapper = mount(ToolBar, {
       global: {
-        plugins: [i18n],
+        plugins: [i18n, router],
       },
     })
+
+    const proLink = wrapper.find('a[href="/pro"]')
+    expect(proLink.exists()).toBe(true)
 
     const githubLink = wrapper.find('a[aria-label="Visiter GitHub"]')
     expect(githubLink.exists()).toBe(true)
@@ -37,7 +41,7 @@ describe('ToolBar', () => {
   it('emits download-cv when the download button is clicked', async () => {
     const wrapper = mount(ToolBar, {
       global: {
-        plugins: [i18n],
+        plugins: [i18n, router],
       },
     })
 

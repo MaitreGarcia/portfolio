@@ -6,7 +6,8 @@
     "visitGithub": "Visiter GitHub",
     "visitLinkedin": "Visiter LinkedIn",
     "downloadCv": "Télécharger le CV",
-    "switchLanguage": "Passer en anglais"
+    "switchLanguage": "Passer en anglais",
+    "contactPro": "Contact / Pro"
   },
   "nav": {
     "about": "À propos",
@@ -40,5 +41,78 @@
     "contact": "Me contacter",
     "downloadCv": "Télécharger mon CV",
     "rights": "Tous droits réservés."
+  },
+  "pro": {
+    "backToPortfolio": "Retour au CV",
+    "badge": "Disponible pour missions & accompagnement",
+    "title": "Architecture Web, Qualité & Automatisation",
+    "subtitle": "Création de sites web et d'applications sur mesure, architecture Vue 3 / TypeScript scalable, automatisation CI/CD et mentorat d'équipes sur mes domaines d'expertise.",
+    "ctaPrimary": "Discuter de votre projet",
+    "ctaSecondary": "Voir mon parcours",
+    "servicesTitle": "Mes prestations",
+    "services": {
+      "architecture": {
+        "title": "Sites web & Applications sur mesure",
+        "description": "Création de sites web ou d'applications personnalisées en Vue 3 & TypeScript (SSR, FSD), migrations Vue 2 vers Vue 3 et optimisation des performances."
+      },
+      "quality": {
+        "title": "Qualité, Tests & CI/CD",
+        "description": "Mise en place de stratégies de tests (Vitest, Cypress), pipelines CI entièrement mockés avant QA, intégration SonarQube et audits Unlighthouse avec quality gates."
+      },
+      "leadership": {
+        "title": "Lead Tech & Mentorat d'équipes",
+        "description": "Mentorat d'équipes sur mes domaines d'expertise (Vue 3, TypeScript, architecture FSD, tests, CI/CD), revues d'architecture et montée en compétences sur vos projets critiques."
+      },
+      "fullstack": {
+        "title": "Full-Stack & Infrastructure",
+        "description": "Développement de microservices Node.js, conteneurisation Docker / Kubernetes, automatisation GitLab CI / GitHub Actions et optimisation des coûts."
+      }
+    },
+    "processTitle": "Comment nous travaillons ensemble",
+    "process": {
+      "step1": {
+        "title": "1. Échange découverte",
+        "description": "Un premier appel gratuit pour comprendre vos enjeux techniques, vos objectifs et vos contraintes."
+      },
+      "step2": {
+        "title": "2. Proposition & feuille de route",
+        "description": "Un plan d'action clair avec périmètre, livrables, jalons et estimation transparente."
+      },
+      "step3": {
+        "title": "3. Exécution & transfert",
+        "description": "Livraison itérative avec code testé, documentation et partage de connaissances pour rendre votre équipe autonome."
+      }
+    },
+    "contactTitle": "Me contacter",
+    "contactSubtitle": "Un projet, un audit ou un besoin d'accompagnement ? Envoyez-moi un message et je vous répondrai rapidement.",
+    "directContactTitle": "Coordonnées directes",
+    "form": {
+      "name": "Nom complet",
+      "namePlaceholder": "Jean Dupont",
+      "email": "Email professionnel",
+      "emailPlaceholder": "jean{'@'}entreprise.com",
+      "company": "Entreprise (optionnel)",
+      "companyPlaceholder": "Nom de votre entreprise",
+      "service": "Type de besoin",
+      "servicesOptions": {
+        "architecture": "Site web / Application sur mesure (Vue 3, TypeScript)",
+        "quality": "Audit qualité, tests (Vitest/Cypress) & CI/CD",
+        "leadership": "Lead Tech / Mentorat d'équipe",
+        "fullstack": "Projet Full-Stack / Microservices",
+        "other": "Autre demande"
+      },
+      "message": "Votre message",
+      "messagePlaceholder": "Décrivez brièvement votre projet, vos objectifs et votre calendrier...",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "sentTitle": "Message envoyé avec succès !",
+      "sentDescription": "Merci pour votre message. Je reviendrai vers vous rapidement.",
+      "sendError": "L'envoi automatique est temporairement indisponible. Vous pouvez ouvrir votre client mail ou copier votre message ci-dessous.",
+      "openMailClient": "Ouvrir mon client mail",
+      "copyMessage": "Copier le message",
+      "copied": "Copié !",
+      "reset": "Nouveau message",
+      "errorRequired": "Veuillez remplir votre nom, un email valide et votre message."
+    }
   }
 }
