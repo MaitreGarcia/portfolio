@@ -15,4 +15,11 @@ describe('router', () => {
     expect(resolved.name).toBe('pro')
     expect(resolved.matched).toHaveLength(1)
   })
+
+  it('resolves /mentions-legales to the legal route', () => {
+    const resolved = router.resolve('/mentions-legales')
+
+    expect(resolved.name).toBe('legal')
+    expect(resolved.matched).toHaveLength(1)
+  })
 })

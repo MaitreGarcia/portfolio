@@ -5,6 +5,7 @@ import {
   ArrowDownTrayIcon,
   ArrowLeftIcon,
   BriefcaseIcon,
+  CalendarDaysIcon,
   CheckCircleIcon,
   ClipboardDocumentIcon,
   CodeBracketSquareIcon,
@@ -20,6 +21,7 @@ import Card from '@/components/Card.vue'
 import CommonContainer from '@/components/CommonContainer.vue'
 import LanguageSelector from '@/components/LanguageSelector.vue'
 import {
+  BOOKING_URL,
   CONTACT_EMAIL,
   CONTACT_PHONE_DISPLAY,
   CONTACT_PHONE_HREF,
@@ -237,6 +239,15 @@ const currentYear = new Date().getFullYear()
             class="inline-flex items-center gap-2 rounded-full bg-amber-500 hover:bg-amber-400 text-brand-dark font-semibold px-6 py-2.5 text-sm shadow-sm transition-colors">
             <EnvelopeIcon class="w-4 h-4" />
             <span>{{ t('pro.ctaPrimary') }}</span>
+          </a>
+          <a
+            v-if="BOOKING_URL"
+            :href="BOOKING_URL"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full border border-amber-400/70 text-amber-300 hover:bg-amber-400/15 font-medium px-6 py-2.5 text-sm transition-colors">
+            <CalendarDaysIcon class="w-4 h-4" />
+            <span>{{ t('pro.bookCall') }}</span>
           </a>
           <RouterLink
             to="/"
@@ -470,6 +481,15 @@ const currentYear = new Date().getFullYear()
                 </a>
                 <div class="flex flex-col gap-2 pt-2 border-t border-slate-100">
                   <a
+                    v-if="BOOKING_URL"
+                    :href="BOOKING_URL"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-brand-dark font-semibold px-4 py-2 text-sm transition-colors">
+                    <CalendarDaysIcon class="w-4 h-4" />
+                    <span>{{ t('pro.bookCall') }}</span>
+                  </a>
+                  <a
                     :href="LINKEDIN_URL"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -499,8 +519,11 @@ const currentYear = new Date().getFullYear()
     </main>
 
     <footer class="mt-8 bg-brand text-white">
-      <div class="max-w-screen-lg mx-auto px-4 py-6 text-center text-xs text-sky-100/70">
-        © {{ currentYear }} Léo Garcia Canelo. {{ t('footer.rights') }}
+      <div class="max-w-screen-lg mx-auto px-4 py-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-sky-100/70">
+        <span>© {{ currentYear }} Léo Garcia Canelo. {{ t('footer.rights') }}</span>
+        <RouterLink to="/mentions-legales" class="hover:text-white underline-offset-4 hover:underline transition-colors">
+          {{ t('footer.legal') }}
+        </RouterLink>
       </div>
     </footer>
   </div>
